@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.14] - 2026-12-30
+
+### Changed
+- Updated `axios` to `^1.23.0`, `typescript` to `^7.1.2`, and `vitest` to `^5.1.2`.
+
 ## [1.0.13] - 2026-10-22
 
 ### Security
@@ -59,7 +64,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Earlier releases were not tracked in a changelog. See the git history for details:
 <https://github.com/manikumarkv/imageright-apis/commits/main>.
 
-[Unreleased]: https://github.com/manikumarkv/imageright-apis/compare/v1.0.13...HEAD
+[Unreleased]: https://github.com/manikumarkv/imageright-apis/compare/v1.0.14...HEAD
+[1.0.14]: https://github.com/manikumarkv/imageright-apis/compare/v1.0.13...v1.0.14
 [1.0.13]: https://github.com/manikumarkv/imageright-apis/compare/v1.0.12...v1.0.13
 [1.0.12]: https://github.com/manikumarkv/imageright-apis/compare/v1.0.11...v1.0.12
 [1.0.11]: https://github.com/manikumarkv/imageright-apis/compare/v1.0.10...v1.0.11

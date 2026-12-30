@@ -1,6 +1,6 @@
 {
   "name": "tmhcc-ir-apis",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "description": "TypeScript client for the Vertafore ImageRight REST APIs (accounts, files, folders, documents, pages, tasks, workflows, and more).",
   "main": "dist/index.js",
   "types": "dist/types/index.d.ts",
@@ -37,11 +37,11 @@
   },
   "devDependencies": {
     "axios-mock-adapter": "^2.1.0",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "axios": "^1.20.0"
+    "axios": "^1.23.0"
   },
   "files": [
     "dist/**/*"
